@@ -17,12 +17,27 @@
 
 ### Απαιτήσεις
 - Εγκατεστημένο το Visual Studio Code απο το Version 1.6 και μετά.
-- Υπολογιστής με λειτουργικό σύστημα **Windows**, **linux** ή **MacOS**.
-
+- Υπολογιστής με λειτουργικό σύστημα **Windows**, **Linux** ή **MacOS**.
 
 ### Βήματα Εγκατάστασης
 1. Κατεβάστε και εγκαταστήστε το extension από το [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=GreekPseudoCode.greekpseudocode).
 2. Εναλλακτικά, κατεβάστε το `.vsix` αρχείο από το repository και εγκαταστήστε το χειροκίνητα με αυτόν τον οδηγό [Manual vsix Installation](https://code.visualstudio.com/docs/editor/extension-marketplace#_install-from-a-vsix).
+
+### **<u>Προαπαιτούμενα Προγράμματα</u>**
+
+Για να λειτουργήσει σωστά το extension με τον Compiler, πρέπει να έχετε εγκαταστήσει τα παρακάτω προγράμματα:
+
+- **GCC (GNU Compiler Collection)**  
+  Κατεβάστε και εγκαταστήστε το GCC (έκδοση 10.3.0) από το παρακάτω άρθρο:  
+  - [Οδηγίες Εγκατάστασης GCC 10.3.0](https://jmeubank.github.io/tdm-gcc/articles/2021-05/10.3.0-release)
+
+- **Compiler του ΕΑΠ**  
+  Κατεβάστε τον compiler του ΕΑΠ από το παρακάτω σύνδεσμο:  
+  - [ΕΑΠ Compiler Install](https://www.dropbox.com/scl/fi/oyeb7jz435l0joglm2h6f/EAP_COMPILER_INSTALL.zip?rlkey=6fzwyljofa1aurpxmj4bvyvo2&st=4ix0b9i7&dl=0)
+
+- **Tutorial Εγκατάστασης**  
+  Για βοήθεια με την εγκατάσταση, μπορείτε να παρακολουθήσετε το παρακάτω tutorial στο YouTube:  
+  - [Οδηγίες Εγκατάστασης GCC και ΕΑΠ Compiler](https://www.youtube.com/watch?v=FUcjTX92cM8)
 
 ---
 
