@@ -50,7 +50,7 @@
 
 - **Tutorial Εγκατάστασης**  
   Για βοήθεια με την εγκατάσταση, μπορείτε να παρακολουθήσετε το παρακάτω tutorial στο YouTube:  
-  - [Οδηγίες Εγκατάστασης GCC και ΕΑΠ Compiler](https://www.youtube.com/watch?v=FUcjTX92cM8)
+  - [Οδηγίες Εγκατάστασης GCC και ΕΑΠ Compiler](https://www.youtube.com/watch?v=EghV1phuO7s)
 
 ---
 
