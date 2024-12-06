@@ -4,6 +4,18 @@
 
 ---
 
+# Manual Page
+
+Μπορείτε να επισκεφθείτε το Manual Page για περισσότερες πληροφορίες σχετικά με τις λειτουργίες και συντακτικές δυνατότητες του εργαλείου εδώ:  
+[Manual Page](https://greek-pseudocode-manual.readthedocs.io/operators.html)
+
+Μπορείτε να δείτε το επίσημο Manual Page repository εδώ:  
+[Manual Page Repository GitHub](https://github.com/AchilleasMakris/readthedocs)
+
+---
+
+
+
 ## Χαρακτηριστικά
 
 - **Συντακτικός Χρωματισμός**: Υποστηρίζει λέξεις-κλειδιά όπως:
